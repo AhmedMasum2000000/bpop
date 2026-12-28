@@ -1,6 +1,6 @@
 # Keeps the repo itself a finished website: whenever content, templates, styles or scripts change,
 # re-render every page (npm run build) and commit the generated files. Hostinger's Git auto-deploy
-# then publishes the result on bpop.bd within seconds.
+# then publishes the result within seconds.
 name: Build site
 
 on:
@@ -35,7 +35,7 @@ jobs:
           node-version: 20
       - run: npm run build
         env:
-          SITE_URL: https://bpop.bd/
+          SITE_URL: https://ahmedmasum2000000.github.io/bpop/
       - name: Commit generated pages
         run: |
           git add -A index.html 404.html sitemap.xml robots.txt feed.xml js/posts.js posts topics stories
